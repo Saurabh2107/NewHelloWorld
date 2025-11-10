@@ -1,0 +1,19 @@
+node {
+        stage('Step1') {
+        // Here we can give any name to the steps 
+        echo "i am in step 1"   
+        }
+          stage('Step2') {
+        // Here we can give any name to the steps 
+        echo "i am in step 2"   
+        }
+          stage('Step3') {
+        // Here we can give any name to the steps 
+        echo "i am in step 3"   
+        }
+          stage('Step4') {
+        // Here we can give any name to the steps 
+        echo "i am in step 4"    
+        }
+        
+}
